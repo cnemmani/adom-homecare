@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adom HomeCare LLC | Caring Beyond Services | Delaware, Ohio</title>
+<meta name="description" content="Adom HomeCare LLC provides compassionate, personalized home care services in Delaware, Ohio and surrounding communities. Caring Beyond Services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue-900:#0a1a4a; --blue-800:#0f2466; --blue-700:#143188; --blue-500:#1f4fd1;
+    --gold-700:#a87a12; --gold-500:#d4a72c; --gold-300:#f1d27a; --gold-100:#fbf3dc;
+    --white:#ffffff; --off:#f7f8fc; --ink:#1c2540; --muted:#5a6480;
+    --radius:16px; --shadow:0 10px 30px rgba(10,26,74,.12);
+    --gold-grad:linear-gradient(135deg,#f6dd8b 0%,#d4a72c 45%,#a87a12 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Open Sans',sans-serif;color:var(--ink);background:var(--white);line-height:1.65}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{font-family:'Montserrat',sans-serif;line-height:1.2;color:var(--blue-900)}
+  .container{width:min(1180px,100% - 32px);margin-inline:auto}
+  .script{font-family:'Great Vibes',cursive;font-weight:400}
+  .eyebrow{display:inline-block;font-family:'Montserrat';font-weight:700;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-700);margin-bottom:.6rem}
+  .section{padding:90px 0}
+  .section-head{text-align:center;max-width:720px;margin:0 auto 50px}
+  .section-head h2{font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:14px}
+  .section-head p{color:var(--muted)}
+  .divider{width:90px;height:4px;border-radius:4px;background:var(--gold-grad);margin:16px auto 0}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-family:'Montserrat';font-weight:700;padding:14px 28px;border-radius:50px;transition:.25s;cursor:pointer;border:0;font-size:1rem}
+  .btn-gold{background:var(--gold-grad);color:var(--blue-900);box-shadow:0 8px 20px rgba(212,167,44,.35)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(212,167,44,.5)}
+  .btn-outline{border:2px solid var(--gold-300);color:var(--white)}
+  .btn-outline:hover{background:rgba(255,255,255,.1)}
+  .btn-blue{background:var(--blue-800);color:var(--white)}
+  .btn-blue:hover{background:var(--blue-700)}
+  svg.ico{width:22px;height:22px;flex:none}
+
+  /* Top bar */
+  .topbar{background:var(--blue-900);color:#dfe5f7;font-size:.88rem}
+  .topbar .container{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 0;flex-wrap:wrap}
+  .topbar a:hover{color:var(--gold-300)}
+  .topbar .group{display:flex;gap:22px;flex-wrap:wrap}
+  .topbar span.g{color:var(--gold-300);font-weight:600}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:var(--white);box-shadow:0 2px 18px rgba(10,26,74,.08);border-bottom:3px solid transparent;border-image:var(--gold-grad) 1}
+  header .container{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+  .logo img{height:84px;width:auto;mix-blend-mode:multiply}
+  nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+  nav a{font-family:'Montserrat';font-weight:600;color:var(--blue-900);font-size:.95rem;position:relative}
+  nav a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--gold-500);transition:.25s}
+  nav a:not(.btn):hover::after{width:100%}
+  nav .btn{padding:11px 22px;font-size:.9rem}
+  .menu-toggle{display:none;background:none;border:0;cursor:pointer;padding:8px}
+  .menu-toggle span{display:block;width:26px;height:3px;background:var(--blue-900);margin:5px 0;border-radius:3px}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 20%,#1f4fd1 0%,transparent 55%),linear-gradient(135deg,var(--blue-900) 0%,var(--blue-700) 100%);color:var(--white)}
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;border:3px solid var(--gold-500);opacity:.45}
+  .hero::before{width:900px;height:900px;left:-560px;bottom:-760px}
+  .hero::after{width:700px;height:700px;right:-380px;top:-480px;border-width:2px}
+  .hero .container{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding:100px 0 110px}
+  .hero h1{color:var(--white);font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;margin-bottom:12px}
+  .hero h1 em{font-style:normal;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .script{font-size:clamp(2rem,4vw,2.8rem);color:var(--gold-300);display:block;margin-bottom:18px}
+  .hero p{font-size:1.12rem;color:#d7def3;max-width:560px;margin-bottom:34px}
+  .hero .actions{display:flex;gap:16px;flex-wrap:wrap}
+  .hero-photo{position:relative}
+  .hero-photo .frame{border-radius:26px;padding:6px;background:var(--gold-grad);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+  .hero-photo img{border-radius:21px;width:100%;aspect-ratio:4/3;object-fit:cover}
+  .badge{position:absolute;left:-26px;bottom:-26px;background:var(--white);color:var(--blue-900);border-radius:14px;padding:14px 20px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;font-family:'Montserrat';font-weight:700;font-size:.95rem}
+  .badge .dot{width:44px;height:44px;border-radius:50%;background:var(--gold-grad);display:grid;place-items:center}
+
+  /* Feature strip */
+  .strip{background:var(--white);margin-top:-50px;position:relative;z-index:2}
+  .strip .grid{display:grid;grid-template-columns:repeat(4,1fr);background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+  .strip .item{padding:28px 24px;display:flex;gap:14px;align-items:flex-start;border-right:1px solid #eef0f6}
+  .strip .item:last-child{border-right:0}
+  .strip .item svg{width:38px;height:38px;color:var(--gold-500);flex:none}
+  .strip h4{font-size:1rem;margin-bottom:4px}
+  .strip p{font-size:.88rem;color:var(--muted)}
+
+  /* About */
+  .about .container{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  .about-visual{position:relative}
+  .about-visual .card{background:linear-gradient(160deg,var(--blue-800),var(--blue-900));color:var(--white);border-radius:24px;padding:46px 40px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .about-visual .card::after{content:"";position:absolute;right:-90px;bottom:-90px;width:240px;height:240px;border-radius:50%;border:3px solid var(--gold-500);opacity:.5}
+  .about-visual .script{font-size:3.4rem;color:var(--gold-300);line-height:1}
+  .about-visual h3{color:var(--white);margin:12px 0 10px;font-size:1.3rem}
+  .about-visual p{color:#d7def3}
+  .about h2{font-size:clamp(1.8rem,3.5vw,2.5rem);margin-bottom:18px}
+  .about p.lead{color:var(--muted);margin-bottom:26px}
+  .mv{display:grid;gap:18px}
+  .mv .box{border-left:4px solid var(--gold-500);background:var(--off);padding:20px 22px;border-radius:0 12px 12px 0}
+  .mv h4{font-size:1.05rem;margin-bottom:6px;color:var(--blue-800)}
+  .mv p{color:var(--muted);font-size:.97rem}
+
+  /* Services */
+  .services{background:var(--off)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .svc{background:var(--white);border-radius:var(--radius);padding:34px 28px;box-shadow:0 4px 18px rgba(10,26,74,.06);transition:.3s;border-top:4px solid transparent}
+  .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-top-color:var(--gold-500)}
+  .svc .ic{width:62px;height:62px;border-radius:16px;background:linear-gradient(135deg,var(--blue-800),var(--blue-500));display:grid;place-items:center;margin-bottom:20px}
+  .svc .ic svg{width:32px;height:32px;color:var(--gold-300)}
+  .svc h3{font-size:1.18rem;margin-bottom:10px}
+  .svc p{color:var(--muted);font-size:.95rem}
+
+  /* Values */
+  .values{background:linear-gradient(135deg,var(--blue-900),var(--blue-800));color:var(--white);position:relative;overflow:hidden}
+  .values::before{content:"";position:absolute;width:800px;height:800px;border-radius:50%;border:2px solid var(--gold-500);opacity:.25;left:50%;top:-560px;transform:translateX(-50%)}
+  .values .section-head h2{color:var(--white)}
+  .values .section-head p{color:#c9d2ee}
+  .val-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative}
+  .val{background:rgba(255,255,255,.06);border:1px solid rgba(241,210,122,.28);border-radius:var(--radius);padding:30px 26px;transition:.3s}
+  .val:hover{background:rgba(255,255,255,.1);border-color:var(--gold-300)}
+  .val .num{font-family:'Montserrat';font-weight:800;font-size:2.2rem;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+  .val h3{color:var(--white);font-size:1.2rem;margin:12px 0 8px}
+  .val p{color:#c9d2ee;font-size:.95rem}
+
+  /* Process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;counter-reset:s}
+  .step{text-align:center;padding:10px}
+  .step .circle{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;background:var(--white);border:3px solid var(--gold-500);display:grid;place-items:center;font-family:'Montserrat';font-weight:800;font-size:1.6rem;color:var(--blue-800);box-shadow:0 0 0 8px var(--gold-100)}
+  .step h4{margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.94rem}
+
+  /* CTA band */
+  .cta{background:var(--gold-grad);padding:60px 0}
+  .cta .container{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+  .cta h2{font-size:clamp(1.5rem,3vw,2.2rem)}
+  .cta p{color:var(--blue-900);opacity:.85;margin-top:6px}
+
+  /* Careers */
+  .careers .container{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .careers h2{font-size:clamp(1.8rem,3.5vw,2.4rem);margin-bottom:16px}
+  .careers p{color:var(--muted);margin-bottom:18px}
+  .checks{list-style:none;display:grid;gap:12px;margin-bottom:28px}
+  .checks li{display:flex;gap:12px;align-items:flex-start}
+  .checks svg{width:22px;height:22px;color:var(--gold-500);flex:none;margin-top:2px}
+  .careers-card{background:var(--off);border-radius:24px;padding:40px;border:1px solid #e7eaf3}
+  .careers-card h3{margin-bottom:16px}
+  .roles{display:grid;gap:12px}
+  .role{background:var(--white);border-radius:12px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(10,26,74,.05);font-family:'Montserrat';font-weight:600;color:var(--blue-900)}
+  .role small{font-family:'Open Sans';font-weight:600;color:var(--gold-700)}
+
+  /* Contact */
+  .contact{background:var(--off)}
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+  .info{background:linear-gradient(160deg,var(--blue-800),var(--blue-900));color:var(--white);border-radius:24px;padding:40px 34px}
+  .info h3{color:var(--white);margin-bottom:24px;font-size:1.4rem}
+  .info .row{display:flex;gap:16px;margin-bottom:22px}
+  .info .row .ic{width:46px;height:46px;border-radius:12px;background:rgba(241,210,122,.15);display:grid;place-items:center;flex:none}
+  .info .row svg{color:var(--gold-300)}
+  .info .row small{display:block;color:var(--gold-300);font-weight:600;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+  .info .row a:hover{color:var(--gold-300)}
+  .info iframe{width:100%;height:200px;border:0;border-radius:14px;margin-top:8px}
+  form{background:var(--white);border-radius:24px;padding:40px 36px;box-shadow:var(--shadow)}
+  form h3{margin-bottom:6px;font-size:1.4rem}
+  form > p{color:var(--muted);margin-bottom:24px}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .fields .full{grid-column:1/-1}
+  label{display:block;font-weight:600;font-size:.86rem;margin-bottom:6px;color:var(--blue-900)}
+  input,select,textarea{width:100%;padding:13px 15px;border:1.5px solid #dde2ee;border-radius:10px;font:inherit;color:var(--ink);background:#fbfcff;transition:.2s}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold-500);box-shadow:0 0 0 4px var(--gold-100)}
+  textarea{min-height:120px;resize:vertical}
+  form .btn{margin-top:20px;width:100%;justify-content:center}
+
+  /* Footer */
+  footer{background:var(--blue-900);color:#c3cbe6;padding:70px 0 0;border-top:4px solid var(--gold-500)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:50px}
+  footer h4{color:var(--white);margin-bottom:18px;font-size:1.05rem}
+  footer ul{list-style:none;display:grid;gap:10px}
+  footer a:hover{color:var(--gold-300)}
+  .foot-brand .logo-wrap{background:var(--white);border-radius:14px;padding:10px 14px;display:inline-block;margin-bottom:16px}
+  .foot-brand img{height:64px}
+  .foot-brand .script{color:var(--gold-300);font-size:1.7rem}
+  .copy{border-top:1px solid rgba(255,255,255,.1);padding:20px 0;font-size:.86rem;text-align:center}
+
+  .call-fab{display:none}
+
+  /* Responsive */
+  @media (max-width:1000px){
+    .hero .container,.about .container,.careers .container,.contact-grid{grid-template-columns:1fr}
+    .hero .container{padding:70px 0 100px;gap:50px}
+    .svc-grid,.val-grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .strip .grid{grid-template-columns:repeat(2,1fr)}
+    .strip .item:nth-child(2){border-right:0}
+    .strip .item:nth-child(-n+2){border-bottom:1px solid #eef0f6}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:860px){
+    .menu-toggle{display:block}
+    nav ul{position:absolute;left:0;right:0;top:100%;background:var(--white);flex-direction:column;gap:0;padding:10px 16px 20px;box-shadow:0 12px 20px rgba(10,26,74,.1);display:none}
+    nav ul.open{display:flex}
+    nav li{width:100%;border-bottom:1px solid #eef0f6}
+    nav li:last-child{border:0;padding-top:14px}
+    nav a{display:block;padding:12px 0}
+    nav .btn{justify-content:center}
+    .topbar .addr{display:none}
+  }
+  @media (max-width:600px){
+    .section{padding:64px 0}
+    .logo img{height:58px}
+    .svc-grid,.val-grid,.steps,.strip .grid,.fields,.foot-grid{grid-template-columns:1fr}
+    .strip .item{border-right:0;border-bottom:1px solid #eef0f6}
+    .badge{left:12px;bottom:-22px;font-size:.85rem}
+    form,.info,.careers-card{padding:30px 22px}
+    .topbar .group{gap:14px}
+    .topbar .email{display:none}
+    .call-fab{display:flex;position:fixed;right:16px;bottom:16px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--gold-grad);align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+    .call-fab svg{color:var(--blue-900);width:26px;height:26px}
+  }
+</style>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="m9 14 2 2 4-4"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+    <symbol id="i-meal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z"/><path d="m8.5 8.5 7 7"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9L18 10l-2.7-3.6A2 2 0 0 0 13.7 6H7.3a2 2 0 0 0-1.6.8L3 10l-1.1.4A2 2 0 0 0 1 12.3V16c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/></symbol>
+  </defs>
+</svg>
+
+<div class="topbar">
+  <div class="container">
+    <div class="group">
+      <a href="tel:+16147473887"><span class="g">P:</span> 614-747-3887</a>
+      <a href="tel:+13305646260"><span class="g">P:</span> 330-564-6260</a>
+      <a class="email" href="mailto:info@adomgracehomecare.com">info@adomgracehomecare.com</a>
+    </div>
+    <div class="addr">329 Pisa Loop, Delaware, OH 43015</div>
+  </div>
+</div>
+
+<header>
+  <div class="container">
+    <a href="#home" class="logo" aria-label="Adom HomeCare LLC home"><img src="images/logo.png" alt="Adom HomeCare LLC — Caring Beyond Services"></a>
+    <nav>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#values">Our Values</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="btn btn-gold">Free Consultation</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div>
+      <span class="eyebrow" style="color:var(--gold-300)">Home Care in Delaware, Ohio</span>
+      <h1>Compassionate Care, <em>Right at Home</em></h1>
+      <span class="script">Caring Beyond Services</span>
+      <p>Personalized home care that protects the dignity, comfort and independence of your loved ones. We serve every client with love, integrity and grace, as if they were our own family.</p>
+      <div class="actions">
+        <a href="#contact" class="btn btn-gold">Request a Free Consultation</a>
+        <a href="tel:+16147473887" class="btn btn-outline"><svg class="ico"><use href="#i-phone"/></svg> 614-747-3887</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="frame"><img src="images/caregiver.jpg" alt="Smiling caregiver with an elderly client"></div>
+      <div class="badge"><span class="dot"><svg class="ico" style="color:var(--blue-900)"><use href="#i-heart"/></svg></span> Care guided by grace</div>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="container">
+    <div class="grid">
+      <div class="item"><svg><use href="#i-clip"/></svg><div><h4>Personalized Care Plans</h4><p>Built around each client's needs and routines.</p></div></div>
+      <div class="item"><svg><use href="#i-users"/></svg><div><h4>Caring Professionals</h4><p>Screened, trained and compassionate caregivers.</p></div></div>
+      <div class="item"><svg><use href="#i-clock"/></svg><div><h4>Flexible Scheduling</h4><p>Hourly, daily or ongoing support when you need it.</p></div></div>
+      <div class="item"><svg><use href="#i-shield"/></svg><div><h4>Dignity &amp; Respect</h4><p>We honor every person's privacy and independence.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-visual">
+      <div class="card">
+        <span class="script">Adom</span>
+        <h3>Means “Grace”</h3>
+        <p>Our name comes from the Akan (Twi) word for <strong style="color:var(--gold-300)">grace</strong>. It reminds us every day of how we serve: with love, kindness and a commitment to humanity. We give care that goes beyond the task, to the heart of the person.</p>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">About Adom HomeCare</span>
+      <h2>Serving Families with Love &amp; Dignity</h2>
+      <p class="lead">Adom HomeCare LLC is a faith-inspired home care agency in Delaware, Ohio. We help seniors and people who need extra support live safely and comfortably in the place they love most: their home.</p>
+      <div class="mv">
+        <div class="box">
+          <h4>Our Mission</h4>
+          <p>To compassionately serve the needs of humanity by providing exceptional, personalized home care services that enhance the quality of life, dignity, and independence of those we serve.</p>
+        </div>
+        <div class="box">
+          <h4>Our Vision</h4>
+          <p>To be a trusted leader in home care, known for our unwavering commitment to compassion, integrity, and excellence in serving individuals and families with love and dignity.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOTE: Confirm the service list against the Adom HomeCare policy document before launch. -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">What We Offer</span>
+      <h2>Our Home Care Services</h2>
+      <p>Support for daily living, tailored to each client and delivered with warmth and professionalism.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="svc-grid">
+      <div class="svc"><div class="ic"><svg><use href="#i-hand"/></svg></div><h3>Personal Care</h3><p>Respectful help with bathing, grooming, dressing, toileting, mobility and transfers.</p></div>
+      <div class="svc"><div class="ic"><svg><use href="#i-chat"/></svg></div><h3>Companionship</h3><p>Friendly conversation, activities, outings and emotional support to ease loneliness.</p></div>
+      <div class="svc"><div class="ic"><svg><use href="#i-home"/></svg></div><h3>Homemaking</h3><p>Light housekeeping, laundry, linen changes and keeping the home safe and tidy.</p></div>
+      <div class="svc"><div class="ic"><svg><use href="#i-meal"/></svg></div><h3>Meal Preparation</h3><p>Nutritious meals planned around dietary needs and personal preferences.</p></div>
+      <div class="svc"><div class="ic"><svg><use href="#i-pill"/></svg></div><h3>Medication Reminders</h3><p>Timely reminders so clients stay on track with their prescribed routines.</p></div>
+      <div class="svc"><div class="ic"><svg><use href="#i-car"/></svg></div><h3>Errands &amp; Transportation</h3><p>Help getting to appointments, grocery shopping, the pharmacy and community activities.</p></div>
+      <div class="svc"><div class="ic"><svg><use href="#i-moon"/></svg></div><h3>Respite Care</h3><p>Short-term relief for family caregivers, so you can rest and recharge without worry.</p></div>
+      <div class="svc"><div class="ic"><svg><use href="#i-brain"/></svg></div><h3>Memory Care Support</h3><p>Patient, structured support for clients living with Alzheimer's or dementia.</p></div>
+      <div class="svc"><div class="ic"><svg><use href="#i-heart"/></svg></div><h3>Post-Hospital Support</h3><p>Help through recovery after a hospital stay, surgery or illness at home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section values" id="values">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--gold-300)">What Guides Us</span>
+      <h2>Our Core Values</h2>
+      <p>Six principles shape every visit, every decision and every relationship we build.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="val-grid">
+      <div class="val"><div class="num">01</div><h3>Compassion</h3><p>We care deeply and serve wholeheartedly, treating every client with empathy and kindness.</p></div>
+      <div class="val"><div class="num">02</div><h3>Integrity</h3><p>We uphold the highest standards of honesty, ethics, and accountability in all we do.</p></div>
+      <div class="val"><div class="num">03</div><h3>Excellence</h3><p>We strive for the highest quality of care through continuous improvement and professional development.</p></div>
+      <div class="val"><div class="num">04</div><h3>Respect</h3><p>We honor the uniqueness, privacy, and dignity of every individual.</p></div>
+      <div class="val"><div class="num">05</div><h3>Service</h3><p>We are devoted to meeting the physical, emotional, and spiritual needs of those we serve.</p></div>
+      <div class="val"><div class="num">06</div><h3>Faith-Inspired Care</h3><p>Guided by grace (“Adom”), we serve with love, compassion, and a commitment to humanity.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Getting Started</span>
+      <h2>How It Works</h2>
+      <p>Starting care is simple. We walk with you every step of the way.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="circle">1</div><h4>Reach Out</h4><p>Call us or send a message. We'll listen to your needs and answer your questions.</p></div>
+      <div class="step"><div class="circle">2</div><h4>Free Assessment</h4><p>We meet with you and your loved one to understand their needs, routines and goals.</p></div>
+      <div class="step"><div class="circle">3</div><h4>Personal Care Plan</h4><p>Together we create a care plan and match a caregiver suited to your loved one.</p></div>
+      <div class="step"><div class="circle">4</div><h4>Care Begins</h4><p>Care starts at home, and we keep checking in to make sure it's going well.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <div>
+      <h2>Ready to talk about care for your loved one?</h2>
+      <p>Call today for a free, no-obligation consultation.</p>
+    </div>
+    <a href="tel:+16147473887" class="btn btn-blue"><svg class="ico"><use href="#i-phone"/></svg> Call 614-747-3887</a>
+  </div>
+</section>
+
+<section class="section careers" id="careers">
+  <div class="container">
+    <div>
+      <span class="eyebrow">Careers</span>
+      <h2>Join Our Caring Team</h2>
+      <p>Are you compassionate, dependable and passionate about helping others? Adom HomeCare is looking for caregivers who want to make a real difference in people's lives.</p>
+      <ul class="checks">
+        <li><svg><use href="#i-check"/></svg> Flexible schedules that fit your life</li>
+        <li><svg><use href="#i-check"/></svg> Ongoing training and professional development</li>
+        <li><svg><use href="#i-check"/></svg> A supportive, faith-inspired work culture</li>
+        <li><svg><use href="#i-check"/></svg> Meaningful work serving families in our community</li>
+      </ul>
+      <a href="mailto:info@adomgracehomecare.com?subject=Job%20Application%20-%20Adom%20HomeCare" class="btn btn-gold">Apply Today</a>
+    </div>
+    <div class="careers-card">
+      <h3>Positions We Hire For</h3>
+      <div class="roles">
+        <div class="role">Home Health Aide (HHA) <small>Full / Part-time</small></div>
+        <div class="role">State Tested Nurse Aide (STNA) <small>Full / Part-time</small></div>
+        <div class="role">Personal Care Aide <small>Flexible</small></div>
+        <div class="role">Companion / Homemaker <small>Flexible</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Contact Us</span>
+      <h2>We're Here to Help</h2>
+      <p>Have a question or ready to schedule a free consultation? Reach out. We'd love to hear from you.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="info">
+        <h3>Get in Touch</h3>
+        <div class="row"><div class="ic"><svg class="ico"><use href="#i-phone"/></svg></div><div><small>Phone</small><a href="tel:+16147473887">614-747-3887</a><br><a href="tel:+13305646260">330-564-6260</a></div></div>
+        <div class="row"><div class="ic"><svg class="ico"><use href="#i-mail"/></svg></div><div><small>Email</small><a href="mailto:info@adomgracehomecare.com">info@adomgracehomecare.com</a><br><a href="mailto:adomgracehomecare@gmail.com">adomgracehomecare@gmail.com</a></div></div>
+        <div class="row"><div class="ic"><svg class="ico"><use href="#i-pin"/></svg></div><div><small>Office</small>329 Pisa Loop<br>Delaware, OH 43015</div></div>
+        <iframe title="Map to Adom HomeCare" loading="lazy" src="https://maps.google.com/maps?q=329%20Pisa%20Loop%2C%20Delaware%2C%20OH%2043015&z=14&output=embed"></iframe>
+      </div>
+      <form id="contactForm">
+        <h3>Request a Free Consultation</h3>
+        <p>Fill out the form and we will get back to you as soon as possible.</p>
+        <div class="fields">
+          <div><label for="name">Full Name</label><input id="name" name="name" required></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required></div>
+          <div class="full"><label for="email">Email</label><input id="email" name="email" type="email"></div>
+          <div class="full"><label for="service">Service of Interest</label>
+            <select id="service" name="service">
+              <option>Personal Care</option><option>Companionship</option><option>Homemaking</option>
+              <option>Meal Preparation</option><option>Medication Reminders</option><option>Errands &amp; Transportation</option>
+              <option>Respite Care</option><option>Memory Care Support</option><option>Post-Hospital Support</option>
+              <option>Employment / Careers</option><option>Other</option>
+            </select></div>
+          <div class="full"><label for="msg">How can we help?</label><textarea id="msg" name="message" placeholder="Please don't include medical details here. We'll discuss them privately."></textarea></div>
+        </div>
+        <button class="btn btn-gold" type="submit">Send Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo-wrap"><img src="images/logo.png" alt="Adom HomeCare LLC"></div>
+        <p>Compassionate, personalized home care that enhances quality of life, dignity and independence.</p>
+        <p class="script">Caring Beyond Services</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#values">Core Values</a></li><li><a href="#careers">Careers</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul><li>Personal Care</li><li>Companionship</li><li>Homemaking</li><li>Respite Care</li><li>Memory Care Support</li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+16147473887">614-747-3887</a></li>
+          <li><a href="tel:+13305646260">330-564-6260</a></li>
+          <li><a href="mailto:info@adomgracehomecare.com">info@adomgracehomecare.com</a></li>
+          <li>329 Pisa Loop, Delaware, OH 43015</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Adom HomeCare LLC. All rights reserved.</div>
+</footer>
+
+<a href="tel:+16147473887" class="call-fab" aria-label="Call Adom HomeCare"><svg><use href="#i-phone"/></svg></a>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const toggle = document.querySelector('.menu-toggle'), menu = document.getElementById('menu');
+  toggle.addEventListener('click', () => { const o = menu.classList.toggle('open'); toggle.setAttribute('aria-expanded', o); });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+  // Opens the visitor's email app with the form filled in.
+  // When the site goes live, swap this for a form service (e.g. Formspree) so messages arrive automatically.
+  document.getElementById('contactForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const body = `Name: ${f.get('name')}\nPhone: ${f.get('phone')}\nEmail: ${f.get('email')}\nService: ${f.get('service')}\n\n${f.get('message')}`;
+    location.href = `mailto:info@adomgracehomecare.com?subject=${encodeURIComponent('Consultation Request - ' + f.get('name'))}&body=${encodeURIComponent(body)}`;
+  });
+</script>
+</body>
+</html>
